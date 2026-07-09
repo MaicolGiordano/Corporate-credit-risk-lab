@@ -1,0 +1,10 @@
+0
+"              precision    recall  f1-score   support
+
+Non-bankrupt       1.00      0.99      0.99      4400
+    Bankrupt       0.87      0.97      0.92       328
+
+    accuracy                           0.99      4728
+   macro avg       0.94      0.98      0.96      4728
+weighted avg       0.99      0.99      0.99      4728
+"
