@@ -23,13 +23,13 @@ The project uses the Polish Bankrupt dataset, specifically the 5year.arff file.
 
 ### Dataset Characteristics
 | Item | Description |
-| -- | | -- |
+| --- | --- |
 | Dataset | Polish Companies Bankruptcy |
-| File used | 5year.arff |
-| Observations | 5910 companies |
+| File used | `5year.arff` |
+| Observations | 5,910 companies |
 | Features | 64 financial ratios |
-| Target variable | class |
-| Class 0 | Non-bankrupt| 
+| Target variable | `class` |
+| Class 0 | Non-bankrupt |
 | Class 1 | Bankrupt |
 
 
@@ -203,16 +203,18 @@ This step makes the model output easier to interpret from a business and credit 
 
 The Logistic Regression model provides a useful baseline. It achieves relatively high recall for bankrupt companies, but it also produces many false positives. For this reason, it can be interpreted as a conservative early-warning model.
 
-The XGBoost model improves the overall precision-recall trade-off and provides more useful predicted probabilities for risk scoring.
+The XGBoost model improves the overall precision-recall trade-off and provides more reliable predicted probabilities for risk scoring.
 
-A summary of the final model results is reported below.
+A summary of the final test-set results is reported below.
 
 | Model | Threshold | Accuracy | Precision Class 1 | Recall Class 1 | F1-score Class 1 | ROC-AUC |
 |---|---:|---:|---:|---:|---:|---:|
-| Logistic Regression | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE |
-| XGBoost | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE | INSERT_VALUE |
+| Logistic Regression | 0.40 | 0.663 | 0.147 | 0.805 | 0.249 | 0.819 |
+| XGBoost | 0.70 | 0.953 | 0.667 | 0.634 | 0.650 | 0.941 |
 
-The final XGBoost model is selected for the risk scoring phase because it provides a better balance between predictive performance and probability-based classification.
+The final XGBoost model is selected for the risk-scoring phase because it provides a substantially better balance between precision and recall, stronger overall classification performance, and a higher ROC-AUC.
+
+However, Logistic Regression remains useful as a conservative early-warning model because it identifies a larger proportion of bankrupt companies.
 
 ---
 
