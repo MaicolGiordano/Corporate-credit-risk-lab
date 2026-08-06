@@ -1,5 +1,9 @@
 pandas
-NumPy
+numpy
+scipy
 scikit-learn
-XGBoost
-Matplotlib
+xgboost
+matplotlib
+seaborn
+joblib
+jupyter
