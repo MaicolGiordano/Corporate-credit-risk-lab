@@ -19,3 +19,6 @@ data/raw/
 # Models
 models/*.pkl
 models/*.joblib 
+
+# Folders
+*.egg-info/
